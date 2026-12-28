@@ -1,0 +1,7 @@
+# Example target list for pentest_auto.sh
+# Format: one CIDR or single IP per line. '#' starts a comment.
+# Replace with your authorized scope before running.
+10.0.0.0/24
+192.168.1.0/24
+172.16.0.0/26
+# 10.0.0.5/32

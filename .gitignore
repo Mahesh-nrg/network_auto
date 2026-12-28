@@ -1,0 +1,28 @@
+# Scan output / results - never commit live engagement data
+pentest_results_*/
+results/
+*.xlsx
+*.xls
+
+# Logs
+*.log
+*.log.live
+*.log.partial
+*.gnmap
+*.nmap
+*.xml
+logs/
+status/
+raw/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local target lists with real client scope - keep only the example
+targets/*.txt
+!targets/example_subnets.txt
+
+# Misc
+.DS_Store
+*.swp
